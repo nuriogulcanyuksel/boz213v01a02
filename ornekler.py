@@ -1,0 +1,122 @@
+# HAZIR ÖRNEKLER (uydurma veriler, gerçek kayıt değildir)
+# Her satır: kelime başlangıç bitiş (saniye)
+
+ORNEKLER = {                            # sözlük (dict): örneğin adı -> metni
+    'Karışık örnek': """
+Merhaba, 0.0 0.5
+bugün 0.6 0.9
+size 1.0 1.2
+şey 2.0 2.3
+projemizi 2.4 2.9
+anlatacağım. 3.0 3.6
+Her 4.4 4.6
+şey 4.7 4.9
+sesle 5.0 5.3
+başlıyor. 5.4 5.9
+Iıı, 6.0 6.4
+yani 6.5 6.8
+program 6.9 7.3
+sayıyor. 7.4 7.9
+Maliyet 8.0 8.4
+düştü, 8.5 8.8
+yani 8.9 9.1
+proje 9.2 9.5
+verimli. 9.6 10.0
+""",
+    'Akıcı sunum': """
+Merhaba, 0.0 0.4
+bugün 0.5 0.7
+size 0.8 1.0
+geri 1.1 1.3
+dönüşümü 1.4 1.8
+anlatacağım. 1.9 2.5
+Evde 3.1 3.3
+çöpe 3.4 3.6
+attığımız 3.7 4.2
+her 4.3 4.5
+şey 4.6 4.8
+aslında 4.9 5.3
+değerli 5.4 5.8
+olabilir. 5.9 6.3
+Cam, 6.9 7.1
+kâğıt 7.2 7.4
+ve 7.5 7.6
+plastik 7.7 8.1
+ayrı 8.2 8.4
+toplanırsa 8.5 9.0
+yeniden 9.1 9.5
+kullanılır, 9.6 10.1
+yani 10.2 10.4
+doğa 10.5 10.7
+daha 10.8 11.0
+az 11.1 11.2
+kirlenir. 11.3 11.7
+Siz 12.4 12.6
+de 12.7 12.8
+bugün 12.9 13.1
+bir 13.2 13.4
+şey 13.5 13.7
+yaparak 13.8 14.2
+başlayabilirsiniz. 14.3 15.2
+""",
+    'Hızlı konuşan': """
+Merhaba 0.0 0.3
+arkadaşlar 0.4 0.8
+ben 0.9 1.0
+size 1.1 1.3
+uzayı 1.4 1.6
+anlatacağım 1.7 2.1
+çok 2.2 2.3
+heyecanlıyım. 2.4 2.9
+Güneş 3.0 3.2
+sisteminde 3.3 3.7
+sekiz 3.8 4.0
+gezegen 4.1 4.4
+var 4.5 4.6
+en 4.7 4.8
+büyüğü 4.9 5.1
+Jüpiter 5.2 5.5
+en 5.6 5.7
+küçüğü 5.8 6.0
+Merkür. 6.1 6.3
+Dünya 6.4 6.6
+güneşe 6.7 6.9
+üçüncü 7.0 7.2
+sırada 7.3 7.5
+şey 7.6 7.7
+ay 7.8 7.9
+da 8.0 8.1
+dünyanın 8.2 8.5
+uydusu 8.6 8.8
+hepsi 8.9 9.1
+bu 9.2 9.3
+kadar 9.4 9.6
+teşekkürler. 9.7 10.1
+""",
+    'Hazırlıksız öğrenci': """
+Iıı, 0.0 0.2
+merhaba. 1.1 1.6
+Şey, 2.7 2.9
+ben 3.6 3.8
+size 3.9 4.2
+eee 5.0 5.2
+suyun 5.3 5.7
+önemini 5.8 6.3
+anlatacağım. 7.3 8.1
+Yani 9.2 9.5
+ııı 9.6 9.8
+su 9.9 10.0
+hani 10.7 11.0
+çok 11.1 11.3
+önemli. 11.4 11.8
+İşte 13.1 13.4
+su 14.2 14.3
+olmazsa 14.4 14.9
+şey 15.8 16.0
+yaşam 16.1 16.5
+olmaz 16.6 17.0
+falan. 17.1 17.5
+""",
+}
+
+ORNEK = ORNEKLER['Karışık örnek']
